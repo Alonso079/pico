@@ -1,4 +1,10 @@
-La placa principal de **ONE-X** integra el procesador **Rockchip RK3576** y el microcontrolador **RP2350B** en una PCB de 143,16 × 58,52 mm. El RK3576 gestiona los puertos de alta velocidad, los 8 GB de memoria LPDDR5 y los 64 GB de almacenamiento UFS. El RP2350B se encarga de la pantalla, los controles del frontal y el panel táctil lateral.
+# PICO
+
+**Plataforma de Investigación, Conectividad y Operaciones.**
+
+PICO se basa en la arquitectura de **ONE-X**. Su placa principal integra el procesador **Rockchip RK3576** y el microcontrolador **RP2350B** en una PCB de 143,16 × 58,52 mm.
+
+El RK3576 gestiona los puertos de alta velocidad, los 8 GB de memoria LPDDR5 y los 64 GB de almacenamiento UFS. El RP2350B se encarga de la pantalla, los controles del frontal y el panel táctil lateral.
 
 [Esquema eléctrico · 23 hojas](esquema-r15.pdf) · [Proyecto KiCad](main-pcb.kicad_pro) · [Diseño de la PCB](main-pcb.kicad_pcb) · [Lista de componentes](componentes-r15.csv) · [Informe de verificación](validacion.txt)
 
@@ -85,4 +91,6 @@ SHA-256 de `ONEXR15_JLCPCB_HDI14.zip`
 
 ## Referencias de diseño
 
-El proyecto toma como referencias la arquitectura de [G4MEOVER ONE-X EVT6](https://github.com/G4MEOVER18/g4meover-one-x/tree/32adb17742c04af86f960f2ea9435c2e2a5064d7) y el [modelo mecánico B.1 de Flipper Devices](https://github.com/flipperdevices/flipperone-mechanics/tree/8d90ad86b3ed2e83e5cf20c538233c9a09dadb8f/CURRENT/B.1). El esquema y el trazado de la R15 corresponden a una adaptación independiente para ONE-X.
+El esquema y el trazado de PICO R15 son una adaptación independiente de la arquitectura de [G4MEOVER ONE-X EVT6](https://github.com/G4MEOVER18/g4meover-one-x/tree/32adb17742c04af86f960f2ea9435c2e2a5064d7). El diseño físico toma como referencia el [modelo mecánico B.1 de Flipper Devices](https://github.com/flipperdevices/flipperone-mechanics/tree/8d90ad86b3ed2e83e5cf20c538233c9a09dadb8f/CURRENT/B.1).
+
+Los archivos técnicos de la revisión R15 conservan los identificadores `ONE-X` y `ONEXR15`.
