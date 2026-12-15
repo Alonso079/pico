@@ -1,0 +1,9 @@
+Principal ERC, DRC, conexiones abiertas y diferencias con el esquema 0 0 0 0
+Principal 786 huellas, 14 capas, {'PCB_TRACK': 20399, 'PCB_VIA': 8343}
+HDI 2+10+2. Excellon verificado. 6420 microvías, relación máxima 0.83333 a 1. Margen mínimo al borde 0.515 mm.
+Principal con modelo 3D asignado en 727 piezas previstas. Incluye volúmenes aproximados.
+LPDDR5. Coinciden los 1366 tramos y vías de señal de R12 en XY. 159 tramos pasan a L5. L6 queda para GND.
+Redes con nombre {'Completa': 708}
+Integración de puertos. Comprobadas 132 redes de referencia.
+Comparación de 24 pares por cobre XY. Mayor diferencia 13.5868 mm en HDMI_D3P
+Prototipo digital. Pendientes la integridad de señal, potencia y montaje. No fabricar ni alimentar.

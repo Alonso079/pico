@@ -1,0 +1,30 @@
+First prototype run | 5 bare 14-layer HDI PCBs | Setup fee and budgetary price
+
+Hello,
+
+Can you waive engineering (NRE), CAM setup and tooling charges on the first
+order of five identical bare boards? Please state whether each fee is waived,
+included in the board price or charged separately. If a waiver requires a
+minimum spend, a repeat order, a shared panel or assembly, please say so.
+
+Please check these requirements before we exchange design files.
+
+- One design, 143.16 x 58.52 mm, 14-layer FR-4, HDI 2+10+2, 1.60 mm, ENIG.
+- 35 um outer and 18 um inner copper. Minimum trace / gap 90 / 100 um.
+- 6,420 copper-filled, planarized laser microvias on L1-L2, L2-L3, L12-L13
+  and L13-L14, including stacked vias and via-in-pad. Nominal pressed
+  dielectric 75 um per interface. Can you accept 5,460 holes of 90 um
+  with 240 um pads and 960 holes of 100 um without changing the layout?
+- 1,500 filled and capped mechanical buried vias L3-L12, 150 and 200 um.
+- 423 through vias, 200 um minimum drill, 192 requiring fill and cap.
+  Keep component holes and slots open. Mask and legend on both sides.
+
+Please give the total in USD for five finished bare boards with all required
+lamination, drilling, filling, plating and electrical testing. List any
+excluded processes, lead time and shipping to Chile separately. Please flag
+any costs that can only be established after CAM review.
+
+This is a preliminary pricing inquiry only. No parts, assembly or production
+authorization are included.
+
+Thank you.

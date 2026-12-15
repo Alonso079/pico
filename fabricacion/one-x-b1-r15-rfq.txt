@@ -1,0 +1,31 @@
+ONE-X B.1 R15 | Main PCB | Request for quotation and DFM review only
+Please quote five bare prototype boards. Do not start production.
+
+Use ONEXR15_JLCPCB_HDI14.zip for the main PCB. Please verify all 14 layers in CAM.
+Gerber X2 and metric Excellon share an absolute origin. One board per outline.
+The centerline of ONEXR15.GM1 defines the routed profile, 143.16 x 58.52 mm.
+GTL is L1, G1 through G12 are L2 through L13 in numerical order, and GBL is L14.
+14 copper layers, HDI 2+10+2, 1.60 mm nominal, FR-4, ENIG.
+Nominal copper 35 um outer / 18 um inner. Minimum trace / gap 90 / 100 um.
+Solder mask and legend on both sides. Bare boards only.
+
+Please confirm the following with engineering before quoting.
+- The web form selected 1 oz inner copper. The design calls for 18 um inner
+  copper. Confirm availability and send the proposed stackup for review.
+- L1-L2, L2-L3, L12-L13 and L13-L14 are laser microvias, including stacked
+  and via-in-pad features. Copper fill and planarize. Nominal pressed dielectric
+  thickness is 75 um at each of the four interfaces. Hole diameters 90 and
+  100 um. Confirm 90 um holes with 240 um pads and a 75 um radial annulus.
+- L3-L12 mechanical buried vias, 150 and 200 um holes, filled and capped.
+- 423 through vias, including 192 marked for fill and cap in the source PCB.
+  Quote the applicable fill process separately if required. Confirm a selective
+  fill map with us before production. Keep component holes and slots open.
+- Seven separate drill files. The five numerical suffixes give the physical
+  layer spans. Only PTH and NPTH go through the full board. Both include G85
+  slots. Minimum through via drill is 200 um. Please itemize the lamination
+  and buried via fees separately.
+- Please flag any CAM changes required. Do not substitute drill diameters.
+  Indicate any surcharge for controlled impedance. Targets are pending review.
+
+Please itemize tooling, PCB fabrication, electrical testing and lead time.
+Assembly, components and the two auxiliary boards are excluded.

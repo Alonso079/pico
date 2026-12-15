@@ -1,0 +1,899 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "bb63e993-bce0-51c0-8e85-7cf25731ed32")
+	(paper "A3")
+	(title_block
+		(title "ONE-X B.1 · Principal R15 · estudio eléctrico")
+		(date "2026-12-14")
+		(rev "B.1 R15")
+		(comment 1 "Diseño preliminar | referencias de ONE-Main-2.F0B1C2")
+	)
+	(lib_symbols
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "SYS se mide después del shunt del INA219."
+		(exclude_from_sim no)
+		(at 217.17 116.84 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "03e607a5-8e4a-5a6c-bc83-3cef71d7ed3e")
+	)
+	(text "Dominios de alimentación"
+		(exclude_from_sim no)
+		(at 217.17 109.22 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "4543831a-e39d-54f8-857d-25cf5aac4a35")
+	)
+	(text "Conector, protección y fuentes de 3,3 V y 5 V."
+		(exclude_from_sim no)
+		(at 124.46 29.21 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left top)
+		)
+		(uuid "574af527-906e-5675-b30b-e0ce3f710a10")
+	)
+	(text "Firmware F2, arranque y diagnóstico."
+		(exclude_from_sim no)
+		(at 124.46 78.74 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left top)
+		)
+		(uuid "5a712e32-1159-5750-9633-bbd0f9a81ea4")
+	)
+	(text "BQ25798, INA219 y control de 3,3 V."
+		(exclude_from_sim no)
+		(at 124.46 128.27 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left top)
+		)
+		(uuid "68bbf9c7-5bec-5781-b410-105b23da94d6")
+	)
+	(text "Estudio de la placa principal · interfaces de expansión propuestas."
+		(exclude_from_sim no)
+		(at 19.05 180.34 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "8bbe1227-51bb-5066-bcb3-c98c39064804")
+	)
+	(text "PCAL6416A, control y diagnóstico del GPIO."
+		(exclude_from_sim no)
+		(at 124.46 95.25 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left top)
+		)
+		(uuid "951e89b4-8222-50ca-a5f7-27984cc1e875")
+	)
+	(text "Puerto Key B y enlace PCIe0."
+		(exclude_from_sim no)
+		(at 124.46 45.72 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left top)
+		)
+		(uuid "9fca9d99-8352-5f1a-b1a6-8bf5ce4a8ef4")
+	)
+	(text "AP62600, TMI3112H y distribuciones de 5 V."
+		(exclude_from_sim no)
+		(at 124.46 144.78 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left top)
+		)
+		(uuid "a4b95b25-88c4-5a8d-95b8-9b3e621379ce")
+	)
+	(text "Mapa FCCSP698L y enlaces identificados."
+		(exclude_from_sim no)
+		(at 124.46 111.76 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left top)
+		)
+		(uuid "aff8b984-f32d-51b7-9fb0-65522d4dc434")
+	)
+	(text "Reguladores de CPU, memoria y E/S."
+		(exclude_from_sim no)
+		(at 124.46 161.29 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left top)
+		)
+		(uuid "b5558ad0-8849-5e79-8323-b5f4f1d658aa")
+	)
+	(text "PCB principal · Flipper One"
+		(exclude_from_sim no)
+		(at 19.05 16.51 0)
+		(effects
+			(font
+				(size 1.75 1.75)
+			)
+			(justify left top)
+		)
+		(uuid "ccd35f85-c31c-5f6e-be26-b0aa0dd34edc")
+	)
+	(text "Alimentación y señales de control del módulo."
+		(exclude_from_sim no)
+		(at 124.46 62.23 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left top)
+		)
+		(uuid "e2224e3d-f27b-565c-ae5f-67bb9d443c39")
+	)
+	(text "ONE-X B.1 · R15 · ONE-Main-2.F0B1C2"
+		(exclude_from_sim no)
+		(at 19.05 24.13 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "eaae36ff-9ea0-5b8a-89ae-1e1f2d680a11")
+	)
+	(wire
+		(pts
+			(xy 224.79 132.08) (xy 233.68 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05e1b984-076b-58f2-8d63-bac22935700e")
+	)
+	(wire
+		(pts
+			(xy 113.03 68.58) (xy 124.46 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fde44da1-aa34-5641-9825-8d76594cf4b8")
+	)
+	(global_label "GND"
+		(shape bidirectional)
+		(at 233.68 132.08 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "1965d62c-0bae-56e6-a9e3-dac305ddbbf7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.68 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(global_label "WIFI_HUB_PWR_EN"
+		(shape bidirectional)
+		(at 124.46 68.58 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "6feb3607-de98-5419-843f-7bbfa22b65fa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 124.46 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 224.79 132.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9a877ce2-2b0d-51c8-b1a1-265b89e79aed")
+		(property "Reference" "#FLG001"
+			(at 231.14 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 231.14 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df7d37bb-ce2a-5f24-b7de-35eeae96dd71")
+		)
+		(instances
+			(project "main-pcb"
+				(path "/bb63e993-bce0-51c0-8e85-7cf25731ed32"
+					(reference "#FLG001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 111.76)
+		(size 92.71 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "10598d26-8c74-58b9-8ae7-622c2d1c88a6")
+		(property "Sheetname" "RK3576"
+			(at 20.32 110.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "soc.kicad_sch"
+			(at 20.32 123.19 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-pcb"
+				(path "/bb63e993-bce0-51c0-8e85-7cf25731ed32"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 78.74)
+		(size 92.71 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5ad60aa4-490a-5a7d-b41e-ed453fd4e33c")
+		(property "Sheetname" "MCU RP2350B"
+			(at 20.32 77.47 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 20.32 90.17 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-pcb"
+				(path "/bb63e993-bce0-51c0-8e85-7cf25731ed32"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 45.72)
+		(size 92.71 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "5bcbc3f4-caae-5259-8f8b-70661b74377e")
+		(property "Sheetname" "M.2 X4"
+			(at 20.32 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "m2.kicad_sch"
+			(at 20.32 57.15 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-pcb"
+				(path "/bb63e993-bce0-51c0-8e85-7cf25731ed32"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 62.23)
+		(size 92.71 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "62a675ea-6306-5b05-9448-012a9978e85e")
+		(property "Sheetname" "Wi-Fi y Bluetooth"
+			(at 20.32 60.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "wifi.kicad_sch"
+			(at 20.32 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left top)
+			)
+		)
+		(pin "WIFI_HUB_PWR_EN" input
+			(at 113.03 68.58 0)
+			(uuid "af593f91-ab33-525e-bab1-cf46ac4b4b87")
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "main-pcb"
+				(path "/bb63e993-bce0-51c0-8e85-7cf25731ed32"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 144.78)
+		(size 92.71 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "8eb79587-7c39-59c8-b3ed-6837f7c3ce97")
+		(property "Sheetname" "Fuentes secundarias"
+			(at 20.32 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "supplies.kicad_sch"
+			(at 20.32 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-pcb"
+				(path "/bb63e993-bce0-51c0-8e85-7cf25731ed32"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 95.25)
+		(size 92.71 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "af432405-8e08-56d6-94ea-57fc4c94104f")
+		(property "Sheetname" "Expansor de placa principal"
+			(at 20.32 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "expander.kicad_sch"
+			(at 20.32 106.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-pcb"
+				(path "/bb63e993-bce0-51c0-8e85-7cf25731ed32"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 29.21)
+		(size 92.71 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "dff874bd-06da-50f8-91cf-07a65d757d62")
+		(property "Sheetname" "GPIO X10"
+			(at 20.32 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "gpio.kicad_sch"
+			(at 20.32 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-pcb"
+				(path "/bb63e993-bce0-51c0-8e85-7cf25731ed32"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 128.27)
+		(size 92.71 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ed6f622b-6f1f-5172-8d2a-2ae67a6a03fb")
+		(property "Sheetname" "Carga y entrada USB-C1"
+			(at 20.32 127 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "charge.kicad_sch"
+			(at 20.32 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-pcb"
+				(path "/bb63e993-bce0-51c0-8e85-7cf25731ed32"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 20.32 161.29)
+		(size 92.71 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ffe444d0-46ab-59d4-acb6-c30b28f08095")
+		(property "Sheetname" "PMIC RK806S-5"
+			(at 20.32 160.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.25 1.25)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "pmic.kicad_sch"
+			(at 20.32 172.72 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 0.95 0.95)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "main-pcb"
+				(path "/bb63e993-bce0-51c0-8e85-7cf25731ed32"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet (at 191.77 19.05) (size 72.39 10.16) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0))
+ (uuid 3d59050b-91b8-59e1-bfc5-3a18a7bae1bc) (property "Sheetname" "LPDDR y UFS · 8 GB + 64 GB" (at 191.77 17.78 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+ (property "Sheetfile" "memorias.kicad_sch" (at 191.77 30.48 0) (effects (font (size 0.95 0.95)) (justify left top)))
+ (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "11")))))
+	(sheet (at 191.77 36.83) (size 72.39 10.16) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0))
+ (uuid 55ade450-351e-591c-a442-5c4cf274644b) (property "Sheetname" "Hub USB · SL6341" (at 191.77 35.56 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+ (property "Sheetfile" "hub.kicad_sch" (at 191.77 48.26 0) (effects (font (size 0.95 0.95)) (justify left top)))
+ (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "12")))))
+ (sheet (at 191.77 54.61) (size 72.39 10.16) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0))
+ (uuid 2fbc216b-0012-55e8-bbf5-c13272983026) (property "Sheetname" "USB-C1 y arranque" (at 191.77 53.34 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+ (property "Sheetfile" "otg.kicad_sch" (at 191.77 66.04 0) (effects (font (size 0.95 0.95)) (justify left top)))
+ (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "13")))))
+ (sheet (at 191.77 72.39) (size 72.39 10.16) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0))
+ (uuid 3c67a94c-3b88-547c-a7da-e135aefdec92) (property "Sheetname" "Ethernet Gigabit 0" (at 191.77 71.12 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+ (property "Sheetfile" "ports.kicad_sch" (at 191.77 83.82 0) (effects (font (size 0.95 0.95)) (justify left top)))
+ (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "14")))))
+ (sheet (at 191.77 90.17) (size 72.39 10.16) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0))
+ (uuid 07b747b6-877b-5c4d-913b-0f6fd553dc39) (property "Sheetname" "Control, reloj y tarjetas" (at 191.77 88.9 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+ (property "Sheetfile" "control.kicad_sch" (at 191.77 101.6 0) (effects (font (size 0.95 0.95)) (justify left top)))
+ (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "15")))))
+ (sheet (at 191.77 143.51) (size 72.39 10.16) (stroke (width 0.254) (type solid)) (fill (color 0 0 0 0))
+ (uuid 20b94821-e5fa-5f8e-b0e2-1634e7404cc1) (property "Sheetname" "M.2 y diagnóstico" (at 191.77 142.24 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+ (property "Sheetfile" "auxiliar.kicad_sch" (at 191.77 154.94 0) (effects (font (size 0.95 0.95)) (justify left top)))
+ (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "16")))))
+ (sheet (at 292.1 19.05) (size 82.55 10.16) (stroke (width .254) (type solid)) (fill (color 0 0 0 0))
+     (uuid fc9fbe72-6aaf-5709-b43c-009a9c80b415) (property "Sheetname" "Ethernet Gigabit 1" (at 292.1 17.78 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+     (property "Sheetfile" "lan1.kicad_sch" (at 292.1 30.48 0) (effects (font (size .95 .95)) (justify left top)))
+     (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "17")))))
+(sheet (at 292.1 39.37) (size 82.55 10.16) (stroke (width .254) (type solid)) (fill (color 0 0 0 0))
+     (uuid 80968adb-4942-53f9-83df-2d891cd0a90e) (property "Sheetname" "Salida HDMI A" (at 292.1 38.1 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+     (property "Sheetfile" "video.kicad_sch" (at 292.1 50.8 0) (effects (font (size .95 .95)) (justify left top)))
+     (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "18")))))
+(sheet (at 292.1 59.69) (size 82.55 10.16) (stroke (width .254) (type solid)) (fill (color 0 0 0 0))
+     (uuid bb22c5ab-c586-5de9-b93c-d6214c16f8d3) (property "Sheetname" "USB-A y USB-C2" (at 292.1 58.42 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+     (property "Sheetfile" "superiores.kicad_sch" (at 292.1 71.12 0) (effects (font (size .95 .95)) (justify left top)))
+     (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "19")))))
+(sheet (at 292.1 80.01) (size 82.55 10.16) (stroke (width .254) (type solid)) (fill (color 0 0 0 0))
+     (uuid bb4a6fd0-3c1b-5f54-960b-461ef5631156) (property "Sheetname" "microSD, nano-SIM y eSIM" (at 292.1 78.74 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+     (property "Sheetfile" "tarjetas.kicad_sch" (at 292.1 91.44 0) (effects (font (size .95 .95)) (justify left top)))
+     (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "20")))))
+(sheet (at 292.1 100.33) (size 82.55 10.16) (stroke (width .254) (type solid)) (fill (color 0 0 0 0))
+     (uuid 90c0a54c-6780-595a-a3e9-5758e8e201ec) (property "Sheetname" "Audio analógico y auriculares" (at 292.1 99.06 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+     (property "Sheetfile" "sonido.kicad_sch" (at 292.1 111.76 0) (effects (font (size .95 .95)) (justify left top)))
+     (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "21")))))
+(sheet (at 292.1 120.65) (size 82.55 10.16) (stroke (width .254) (type solid)) (fill (color 0 0 0 0))
+     (uuid 1539ede7-c1a7-50b5-a40c-d36bea72331a) (property "Sheetname" "Batería, arranque y expansión" (at 292.1 119.38 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+     (property "Sheetfile" "servicio.kicad_sch" (at 292.1 132.08 0) (effects (font (size .95 .95)) (justify left top)))
+     (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "22")))))
+(text "R15     /     HDI 2+10+2" (at 20 193 0) (effects (font (size 2.25 2.25)) (justify left top)) (uuid 65ffff96-e57e-5062-a998-db9f6f1869d8))(text "X8 agrupa LCD, audio y control. X14 es un cabezal de servicio. J908 y R1121 cierran el lazo DSG. J902 va al panel independiente." (at 20 204 0) (effects (font (size 1.45 1.45)) (justify left top)) (uuid 55fae822-736a-57da-b1e2-495f88e7b262))(text "Comprobar flex, batería protegida, detección, referencias de tensión y arranque antes de energizar. Sin autorización de fabricación." (at 20 214 0) (effects (font (size 1.45 1.45)) (justify left top)) (uuid 61fab315-4b44-5528-a967-9ba1748b949e))
+(sheet (at 292.1 140.97) (size 82.55 10.16) (stroke (width .254) (type solid)) (fill (color 0 0 0 0))
+     (uuid 41827855-cc61-5217-aa0c-e5393ffd5af3) (property "Sheetname" "Enlace del frontal" (at 292.1 139.7 0) (effects (font (size 1.25 1.25)) (justify left bottom)))
+     (property "Sheetfile" "enlace.kicad_sch" (at 292.1 152.4 0) (effects (font (size .95 .95)) (justify left top)))
+     (instances (project "main-pcb" (path "/bb63e993-bce0-51c0-8e85-7cf25731ed32" (page "23")))))
+ (sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
